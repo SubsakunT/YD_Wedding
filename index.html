@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#fff8f1">
+  <meta name="description" content="You're invited to celebrate our wedding.">
+  <title>Our Wedding | You're Invited</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=IBM+Plex+Sans+Thai:wght@300;400;500;600&family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <link rel="stylesheet" href="assets/css/responsive.css">
+</head>
+<body>
+  <div class="announcement">
+    <span class="announcement-dot"></span>
+    <span data-i18n="announcement">WE'RE GETTING MARRIED · SAVE THE DATE</span>
+    <span class="announcement-dot"></span>
+  </div>
+
+  <header class="site-header" id="top">
+    <a class="brand" href="#top" aria-label="Back to top">Y <span>&</span> D</a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Open menu" aria-expanded="false">
+      <span></span><span></span>
+    </button>
+    <nav class="main-nav" id="mainNav">
+      <a href="#story" data-i18n="navStory">Our Story</a>
+      <a href="#details" data-i18n="navDetails">The Details</a>
+      <a href="#schedule" data-i18n="navSchedule">Schedule</a>
+      <a href="#rsvp" data-i18n="navRsvp">RSVP</a>
+      <a href="#gift" data-i18n="navGift">Gift</a>
+      <button class="language-switch" id="languageSwitch" type="button" aria-label="Switch language">TH / EN</button>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero section-shell">
+      <div class="hero-decor decor-flower">✿</div>
+      <div class="hero-decor decor-star">✳</div>
+      <div class="hero-copy reveal">
+        <p class="eyebrow" data-i18n="heroEyebrow">A DAY TO REMEMBER</p>
+        <h1><span data-config="brideName">Bride Name</span><br><em>&</em> <span data-config="groomName">Groom Name</span></h1>
+        <p class="hero-description" data-i18n="heroDescription">Together with our families, we'd love for you to join us as we begin our forever.</p>
+        <div class="hero-date">
+          <span class="date-line"></span>
+          <strong data-config="dateLabel">SATURDAY · 20 DECEMBER 2026</strong>
+          <span class="date-line"></span>
+        </div>
+        <a class="button button-primary" href="#details"><span data-i18n="heroButton">Explore the invitation</span><span aria-hidden="true">↘</span></a>
+      </div>
+      <div class="hero-visual reveal">
+        <div class="hero-image-frame">
+          <img src="assets/images/hero.jpg"alt="Wedding couple celebrating"class="hero-image">
+          <!-- <span class="image-sticker sticker-one">with love</span> -->
+          <span class="image-sticker sticker-two">♡</span>
+        </div>
+        <div class="hero-caption"><span>EST.</span> <span data-config="year">2026</span></div>
+      </div>
+      <a class="scroll-cue" href="#story"><span></span><small data-i18n="scroll">SCROLL TO EXPLORE</small></a>
+    </section>
+
+    <section class="intro section-pad" id="story">
+      <div class="section-heading reveal">
+        <p class="eyebrow" data-i18n="storyEyebrow">A LITTLE ABOUT US</p>
+        <h2 data-i18n="storyTitle">Two hearts, <em>one story.</em></h2>
+        <p class="section-lead" data-i18n="storyLead">Some moments become memories. Some people become home. We found both in each other.</p>
+      </div>
+      <div class="story-grid">
+        <figure class="story-photo story-photo-one reveal">
+          
+          <img src="assets/images/couple-1.jpg"alt="Wedding flowers and celebration">
+          <!-- <img src="https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=900&q=85" alt="Wedding flowers and celebration"> -->
+          <figcaption data-i18n="storyCaptionOne">The beginning of something beautiful</figcaption>
+        </figure>
+        <div class="story-note reveal">
+          <span class="note-sparkle">✳</span>
+          <p class="script-note" data-i18n="storyQuote">“And suddenly, all the love songs were about you.”</p>
+          <div class="story-divider"></div>
+          <p data-i18n="storyBody">From a simple hello to a thousand little adventures, every chapter has led us here. Now, we'd be so happy to celebrate the next chapter with you.</p>
+          <span class="note-heart">♥</span>
+        </div>
+        <figure class="story-photo story-photo-two reveal">
+          <img src="assets/images/couple-2.jpg"alt="Romantic wedding couple">
+          <!-- <img src="https://images.unsplash.com/photo-1529636798458-92182e662485?auto=format&fit=crop&w=900&q=85" alt="Romantic wedding couple"> -->
+          <figcaption data-i18n="storyCaptionTwo">Our favorite adventure</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="countdown-section section-pad">
+      <div class="countdown-inner reveal">
+        <p class="eyebrow" data-i18n="countEyebrow">THE BIG DAY IS ALMOST HERE</p>
+        <h2 data-i18n="countTitle">Counting down to <em>forever</em></h2>
+        <div class="countdown" id="countdown" aria-live="polite">
+          <div class="count-item"><strong id="days">00</strong><span data-i18n="days">DAYS</span></div>
+          <b>:</b>
+          <div class="count-item"><strong id="hours">00</strong><span data-i18n="hours">HOURS</span></div>
+          <b>:</b>
+          <div class="count-item"><strong id="minutes">00</strong><span data-i18n="minutes">MINUTES</span></div>
+          <b>:</b>
+          <div class="count-item"><strong id="seconds">00</strong><span data-i18n="seconds">SECONDS</span></div>
+        </div>
+        <p class="count-note" data-i18n="countNote">We can't wait to celebrate with you!</p>
+      </div>
+      <span class="count-flower count-flower-left">✿</span>
+      <span class="count-flower count-flower-right">✳</span>
+    </section>
+
+    <section class="details-section section-pad" id="details">
+      <div class="section-heading reveal">
+        <p class="eyebrow" data-i18n="detailsEyebrow">THE DETAILS</p>
+        <h2 data-i18n="detailsTitle">The day we've <em>dreamed of.</em></h2>
+        <p class="section-lead" data-i18n="detailsLead">Here's everything you need to know. We hope to see you there!</p>
+      </div>
+      <div class="details-cards">
+        <article class="detail-card detail-card-pink reveal">
+          <div class="detail-icon">♡</div>
+          <p class="card-kicker" data-i18n="whenKicker">WHEN</p>
+          <h3 data-i18n="whenTitle">Save the date</h3>
+          <p class="detail-main" data-config="dateLong">Saturday, 20 December 2026</p>
+          <p data-config="timeLabel">09:00 AM – 12:00 PM</p>
+        </article>
+        <article class="detail-card detail-card-yellow reveal">
+          <div class="detail-icon">✿</div>
+          <p class="card-kicker" data-i18n="whereKicker">WHERE</p>
+          <h3 data-i18n="whereTitle">The venue</h3>
+          <p class="detail-main" data-config="venueName">The Garden House</p>
+          <p data-config="venueAddress">Mueang, Maha Sarakham, Thailand</p>
+        </article>
+        <article class="detail-card detail-card-mint reveal">
+          <div class="detail-icon">✳</div>
+          <p class="card-kicker" data-i18n="dressKicker">DRESS CODE</p>
+          <h3 data-i18n="dressTitle">Colorful & lovely</h3>
+          <p class="detail-main" data-i18n="dressMain">Pastel shades</p>
+          <div class="dress-swatches" aria-label="Dress code colors">
+            <i style="--swatch:#f5a8b8"></i><i style="--swatch:#f7d47c"></i><i style="--swatch:#a9cbb9"></i><i style="--swatch:#b8b1df"></i><i style="--swatch:#f2c3a5"></i>
+          </div>
+          <p data-i18n="dressNote">Wear a color that makes you feel wonderful.</p>
+        </article>
+      </div>
+      <a class="text-link reveal" data-config-href="mapUrl" href="https://maps.google.com" target="_blank" rel="noopener"><span data-i18n="mapButton">Get directions</span> <span>↗</span></a>
+    </section>
+
+    <section class="schedule-section section-pad" id="schedule">
+      <div class="schedule-layout">
+        <div class="schedule-intro reveal">
+          <p class="eyebrow" data-i18n="scheduleEyebrow">LET'S CELEBRATE</p>
+          <h2 data-i18n="scheduleTitle">A day full of <em>love & joy.</em></h2>
+          <p data-i18n="scheduleLead">A little timeline of our special day. Come celebrate every moment with us.</p>
+          <div class="schedule-stamp">THE<br>WEDDING<br>DAY <span>♥</span></div>
+        </div>
+        <div class="timeline reveal" id="scheduleTimeline">
+          <article class="timeline-item"><time>12:09</time><span class="timeline-dot"></span><div><h3 data-i18n="eventZero">Welcome & Registration</h3><p data-i18n="eventZeroDesc">Welcome our lovely guests</p></div></article>
+          <article class="timeline-item"><time>13:09</time><span class="timeline-dot"></span><div><h3 data-i18n="eventOne">Khan Maak procession</h3><p data-i18n="eventOneDesc">Khan Maak procession</p></div></article>
+          <article class="timeline-item"><time>14:09</time><span class="timeline-dot"></span><div><h3 data-i18n="eventTwo">Engagement Ceremony</h3><p data-i18n="eventTwoDesc">A beautiful beginning</p></div></article>
+          <article class="timeline-item"><time>14:30</time><span class="timeline-dot"></span><div><h3 data-i18n="eventThree">Water Pouring Ceremony</h3><p data-i18n="eventThreeDesc">Blessings from our loved ones</p></div></article>
+          <article class="timeline-item"><time>18:00</time><span class="timeline-dot"></span><div><h3 data-i18n="eventFour">Lunch & Celebration</h3><p data-i18n="eventFourDesc">Good food, warm hugs and happy memories</p></div></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="gallery-section section-pad">
+      <div class="section-heading reveal">
+        <p class="eyebrow" data-i18n="galleryEyebrow">LITTLE MOMENTS, BIG LOVE</p>
+        <h2 data-i18n="galleryTitle">Snapshots of <em>us.</em></h2>
+      </div>
+      <div class="gallery-grid">
+        <img class="gallery-img gallery-tall reveal" src="assets/images/gallery-1.jpg"alt="wedding couple">
+        <img class="gallery-img reveal" src="assets/images/gallery-2.jpg" alt="Wedding table flowers">
+        <img class="gallery-img reveal" src="assets/images/gallery-3.jpg" alt="Wedding reception">
+        <img class="gallery-img reveal" src="assets/images/gallery-4.jpg" alt="Wedding details">
+      </div>
+    </section>
+
+    <section class="rsvp-section section-pad" id="rsvp">
+      <div class="rsvp-decoration">✿</div>
+      <div class="rsvp-card reveal">
+        <p class="eyebrow" data-i18n="rsvpEyebrow">KINDLY RESPOND</p>
+        <h2 data-i18n="rsvpTitle">Will you join <em>us?</em></h2>
+        <p class="section-lead" data-i18n="rsvpLead">Your presence would mean the world to us. Please let us know by <strong data-config="rsvpDeadline">1 December 2026</strong>.</p>
+        <form id="rsvpForm" novalidate>
+          <div class="form-grid">
+            <label class="field"><span data-i18n="formName">Your name</span><input name="guest_name" type="text" placeholder="Name / ชื่อ-นามสกุล" required></label>
+            <label class="field"><span data-i18n="formPhone">Phone number</span><input name="phone" type="tel" placeholder="08X-XXX-XXXX" required></label>
+          </div>
+          <fieldset class="attendance-field">
+            <legend data-i18n="formAttendance">Will you be attending?</legend>
+            <label class="radio-card"><input type="radio" name="attendance" value="YES" checked><span>♡</span><b data-i18n="attendYes">Joyfully accepts</b></label>
+            <label class="radio-card"><input type="radio" name="attendance" value="NO"><span>☁</span><b data-i18n="attendNo">Regretfully declines</b></label>
+          </fieldset>
+          <label class="field guest-count-field" id="guestCountField"><span data-i18n="formGuests">Number of guests (including you)</span><select name="guest_count"><option value="1">1</option><option value="2" selected>2</option><option value="3">3</option><option value="4">4</option><option value="5">5</option><option value="6">6+</option></select></label>
+          <label class="field"><span data-i18n="formNote">A little note for us (optional)</span><textarea name="note" rows="3" placeholder="Write us a little message..."></textarea></label>
+          <button class="button button-primary form-submit" type="submit"><span data-i18n="submitRsvp">Send my RSVP</span><span>♡</span></button>
+          <p class="form-status" id="rsvpStatus" role="status" aria-live="polite"></p>
+          <p class="form-footnote" data-i18n="rsvpFootnote">This form is a visual preview in Phase 1. Submission will be connected to Google Sheets in a later phase.</p>
+        </form>
+      </div>
+    </section>
+
+    <section class="gift-section section-pad" id="gift">
+      <div class="gift-content reveal">
+        <span class="gift-heart">♡</span>
+        <p class="eyebrow" data-i18n="giftEyebrow">A LITTLE NOTE</p>
+        <h2 data-i18n="giftTitle">Your love is the <em>greatest gift.</em></h2>
+        <p class="section-lead" data-i18n="giftLead">Having you with us on our special day is more than enough. If you wish to give us a gift, you can do so here.</p>
+        <div class="gift-preview">
+          <div class="qr-placeholder"><img class="gallery-img reveal" src="assets/images/qrcode.jpg" alt="Wedding details"></div>
+          <div class="gift-bank">
+            <p class="card-kicker" data-i18n="giftBankLabel">BANK DETAILS</p>
+            <h3 data-config="bankName">ธนาคารกสิกรไทย</h3>
+            <p><span data-i18n="accountNameLabel">Account name:</span> <strong data-config="accountName">Account name</strong></p>
+            <p><span data-i18n="accountNumberLabel">Account number:</span> <strong data-config="accountNumber">000-0-00000-0</strong></p>
+            <button class="copy-button" id="copyAccount" type="button" data-i18n="copyAccount">Copy account number</button>
+          </div>
+        </div>
+        <div class="slip-preview">
+          <div><span class="slip-icon">↥</span><div><strong data-i18n="slipTitle">Share your transfer slip</strong><p data-i18n="slipDesc">Slip upload will be available in the next development phase.</p></div></div>
+          <button class="button button-outline" type="button" disabled data-i18n="uploadSlip">Upload slip · Coming soon</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="closing-section">
+      <div class="closing-flower">✿</div>
+      <p class="eyebrow" data-i18n="closingEyebrow">WITH ALL OUR LOVE</p>
+      <h2 data-i18n="closingTitle">Can't wait to see you <em>there!</em></h2>
+      <p><span data-config="brideName">Bride Name</span> <i>&</i> <span data-config="groomName">Groom Name</span></p>
+      <a href="#top" class="back-top" aria-label="Back to top">↑</a>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <span>MADE WITH <b>♥</b> FOR OUR FAVORITE PEOPLE</span>
+    <span data-config="dateLabel">SATURDAY · 20 DECEMBER 2026</span>
+  </footer>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="assets/js/config.js"></script>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
