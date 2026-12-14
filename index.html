@@ -22,7 +22,8 @@
 
   <header class="site-header" id="top">
     <a class="brand" href="#top" aria-label="Back to top">Y <span>&</span> D</a>
-    <button class="menu-toggle" id="menuToggle" aria-label="Open menu" aria-expanded="false">
+    <button class="language-switch" id="languageSwitch" type="button" aria-label="Switch language">TH / EN</button>
+    <!-- <button class="menu-toggle" id="menuToggle" aria-label="Open menu" aria-expanded="false">
       <span></span><span></span>
     </button>
     <nav class="main-nav" id="mainNav">
@@ -31,8 +32,7 @@
       <a href="#schedule" data-i18n="navSchedule">Schedule</a>
       <a href="#rsvp" data-i18n="navRsvp">RSVP</a>
       <a href="#gift" data-i18n="navGift">Gift</a>
-      <button class="language-switch" id="languageSwitch" type="button" aria-label="Switch language">TH / EN</button>
-    </nav>
+    </nav> -->
   </header>
 
   <main>
@@ -128,6 +128,7 @@
           <h3 data-i18n="whereTitle">The venue</h3>
           <p class="detail-main" data-config="venueName">The Garden House</p>
           <p data-config="venueAddress">Mueang, Maha Sarakham, Thailand</p>
+      <a class="text-link reveal" data-config-href="mapUrl" href="https://maps.google.com" target="_blank" rel="noopener"><span data-i18n="mapButton">Click  Location</span> <span>↗</span></a>
         </article>
         <article class="detail-card detail-card-mint reveal">
           <div class="detail-icon">✳</div>
@@ -140,7 +141,6 @@
           <p data-i18n="dressNote">Wear a color that makes you feel wonderful.</p>
         </article>
       </div>
-      <a class="text-link reveal" data-config-href="mapUrl" href="https://maps.google.com" target="_blank" rel="noopener"><span data-i18n="mapButton">Get directions</span> <span>↗</span></a>
     </section>
 
     <section class="schedule-section section-pad" id="schedule">
@@ -190,7 +190,11 @@
             <label class="radio-card"><input type="radio" name="attendance" value="YES" checked><span>♡</span><b data-i18n="attendYes">Joyfully accepts</b></label>
             <label class="radio-card"><input type="radio" name="attendance" value="NO"><span>☁</span><b data-i18n="attendNo">Regretfully declines</b></label>
           </fieldset>
-          <label class="field guest-count-field" id="guestCountField"><span data-i18n="formGuests">Number of guests (including you)</span><select name="guest_count"><option value="1">1</option><option value="2" selected>2</option><option value="3">3</option><option value="4">4</option><option value="5">5</option><option value="6">6+</option></select></label>
+          <label class="field guest-count-field" id="guestCountField"><span data-i18n="formGuests">Number of guests (including you)</span>
+            <select name="guest_count">
+              <option value="1" selected>1</option>
+              <option value="2" >2</option>
+            </select></label>
           <label class="field"><span data-i18n="formNote">A little note for us (optional)</span><textarea name="note" rows="3" placeholder="Write us a little message..."></textarea></label>
           <button class="button button-primary form-submit" type="submit"><span data-i18n="submitRsvp">Send my RSVP</span><span>♡</span></button>
           <p class="form-status" id="rsvpStatus" role="status" aria-live="polite"></p>
