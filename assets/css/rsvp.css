@@ -1,0 +1,12 @@
+#guestCountField[hidden], #giftDetails[hidden] { display: none !important; }
+.required { color: #b83a62; font-weight: 700; }
+#rsvpForm .field input, #rsvpForm .field select, #rsvpForm .field textarea { font-size: 16px; }
+#rsvpForm .form-status { font-size: 13px; }
+#rsvpStatus[data-state="error"] { color: #a82244; }
+#rsvpStatus[data-state="loading"] { color: #6b605a; }
+#rsvpStatus[data-state="success"] { color: #326b46; }
+.rsvp-honeypot { position: absolute; left: -10000px; width: 1px; height: 1px; overflow: hidden; }
+.gift-action { display: flex; justify-content: center; margin: 25px 0; }
+#giftDetails:not([hidden]) { animation: giftReveal .35s ease-out; }
+@keyframes giftReveal { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: translateY(0); } }
+@media (prefers-reduced-motion: reduce) { #giftDetails { animation: none !important; } }
