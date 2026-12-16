@@ -1,7 +1,7 @@
 (() => {
   const form = document.getElementById("giftForm");
   if (!form) return;
-  const name = form.elements.guest_name, phone = form.elements.phone;
+  const name = form.elements.guest_name, phone = " ";
   const amount = form.elements.amount, date = form.elements.transfer_date, slip = form.elements.slip;
   const preview = document.getElementById("giftSlipPreview");
   const image = document.getElementById("giftSlipImage");
