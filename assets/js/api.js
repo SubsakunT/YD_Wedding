@@ -1,3 +1,4 @@
+
 window.WeddingAPI = (() => {
   const endpoint = "/api/wedding";
   async function request(action, data) {
@@ -19,6 +20,7 @@ window.WeddingAPI = (() => {
   return {
     health: () => request("health"),
     getWeddingConfig: async () => (await request("getConfig")).data || {},
-    saveRSVP: async data => (await request("saveRSVP", data)).data
+    saveRSVP: async data => (await request("saveRSVP", data)).data,
+    saveGift: async data => (await request("saveGift", data)).data
   };
 })();
