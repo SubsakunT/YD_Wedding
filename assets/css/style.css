@@ -50,7 +50,7 @@ button { cursor: pointer; }
 .button-primary { background:var(--pink); color:#50383d; }
 .button-outline { background:transparent; border-color:var(--line); color:var(--ink); }
 .hero-visual { width:min(100%,450px); justify-self:center; position:relative; padding:20px 25px 38px; }
-.hero-image-frame { height:510px; border-radius:48% 48% 8px 8px; overflow:hidden; position:relative; background:var(--peach); transform:rotate(2deg); box-shadow:var(--shadow); }
+.hero-image-frame { height:510px; border-radius:48% 48% 8px 8px; overflow:hidden; position:relative; background:var(--peach); transform:rotate(0deg); box-shadow:var(--shadow); }
 .hero-image { width:100%; height:100%; object-fit:cover; }
 .image-sticker { position:absolute; display:grid; place-items:center; border-radius:50%; background:var(--yellow); color:#66523a; box-shadow:0 7px 20px #705c3820; }
 .sticker-one { width:92px; height:92px; bottom:45px; left:-24px; font-family:var(--serif); font-style:italic; font-size:19px; transform:rotate(-12deg); }
