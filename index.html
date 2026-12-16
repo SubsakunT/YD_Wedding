@@ -12,6 +12,7 @@
   <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=IBM+Plex+Sans+Thai:wght@300;400;500;600&family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="assets/css/style.css">
   <link rel="stylesheet" href="assets/css/responsive.css">
+  <link rel="stylesheet" href="assets/css/gift.css">
 </head>
 <body>
   <div class="announcement">
@@ -260,44 +261,218 @@
 </div>
 
 <!-- Gift Details: ซ่อนตั้งแต่แรก -->
-<div class="gift-preview" id="giftDetails" hidden>
+<div id="giftDetails" hidden>
 
-  <div class="qr-placeholder">
-    <img
-      class="gallery-img reveal"
-      src="assets/images/qrcode.jpg"
-      alt="Wedding QR Code"
-    >
+  <!-- QR Code และรายละเอียดบัญชี -->
+  <div class="gift-preview">
+
+    <div class="qr-placeholder">
+      <img
+        class="gallery-img"
+        src="assets/images/qrcode.jpg"
+        alt="Wedding QR Code"
+      >
+    </div>
+
+    <div class="gift-bank">
+
+      <p class="card-kicker" data-i18n="giftBankLabel">
+        BANK DETAILS
+      </p>
+
+      <h3 data-config="bankName">
+        ธนาคารกสิกรไทย
+      </h3>
+
+      <p>
+        <span data-i18n="accountNameLabel">Account name:</span>
+        <strong data-config="accountName">Account name</strong>
+      </p>
+
+      <p>
+        <span data-i18n="accountNumberLabel">Account number:</span>
+        <strong data-config="accountNumber">152-1-63799-0</strong>
+      </p>
+
+      <button
+        class="copy-button"
+        id="copyAccount"
+        type="button"
+        data-i18n="copyAccount"
+      >
+        Copy account number
+      </button>
+
+    </div>
+
   </div>
 
-  <div class="gift-bank">
-    <p class="card-kicker" data-i18n="giftBankLabel">BANK DETAILS</p>
+  <!-- แบบฟอร์มแนบสลิป -->
+  <form
+    id="giftForm"
+    class="gift-form"
+    method="post"
+    action="/api/wedding"
+  >
 
-    <h3 data-config="bankName">ธนาคารกสิกรไทย</h3>
+    <h3 data-gift-text="title">
+      Share your transfer slip
+    </h3>
 
-    <p>
-      <span data-i18n="accountNameLabel">Account name:</span>
-      <strong data-config="accountName">Account name</strong>
+    <p class="gift-form-intro" data-gift-text="intro">
+      After transferring your gift, please send us the slip below.
     </p>
 
-    <p>
-      <span data-i18n="accountNumberLabel">Account number:</span>
-      <strong data-config="accountNumber">152-1-63799-0</strong>
+    <div class="gift-form-grid">
+
+      <!-- ชื่อผู้โอน -->
+      <label class="field">
+        <span>
+          <span data-gift-text="name">Full name</span>
+          <span class="required">*</span>
+        </span>
+
+        <input
+          name="guest_name"
+          type="text"
+          autocomplete="name"
+          placeholder="ชื่อ-นามสกุล / Full name"
+          minlength="3"
+          maxlength="150"
+          required
+        >
+      </label>
+
+      <!-- เบอร์โทรศัพท์ -->
+      <label class="field">
+        <span>
+          <span data-gift-text="phone">Phone number</span>
+          <span class="required">*</span>
+        </span>
+
+        <input
+          name="phone"
+          type="tel"
+          autocomplete="tel"
+          placeholder="08X-XXX-XXXX"
+          maxlength="30"
+          required
+        >
+      </label>
+
+      <!-- จำนวนเงิน -->
+      <label class="field">
+        <span>
+          <span data-gift-text="amount">Amount (THB)</span>
+          <span class="required">*</span>
+        </span>
+
+        <input
+          name="amount"
+          type="number"
+          inputmode="decimal"
+          min="0.01"
+          max="1000000"
+          step="0.01"
+          placeholder="500.00"
+          required
+        >
+      </label>
+
+      <!-- วันที่โอน -->
+      <label class="field">
+        <span>
+          <span data-gift-text="date">Transfer date</span>
+          <span class="required">*</span>
+        </span>
+
+        <input
+          name="transfer_date"
+          type="date"
+          required
+        >
+      </label>
+
+    </div>
+
+    <!-- เลือกรูปสลิป -->
+    <label class="field gift-file-field">
+      <span>
+        <span data-gift-text="slip">Transfer slip</span>
+        <span class="required">*</span>
+      </span>
+
+      <input
+        name="slip"
+        type="file"
+        accept=".jpg,.jpeg,.png,.webp,image/jpeg,image/png,image/webp"
+        aria-describedby="giftFileHint"
+        required
+      >
+
+      <small id="giftFileHint" data-gift-text="fileHint">
+        JPG, PNG or WebP · Maximum 3 MiB
+      </small>
+    </label>
+
+    <!-- แสดงตัวอย่างรูปสลิป -->
+    <div id="giftSlipPreview" class="gift-slip-preview" hidden>
+
+      <img
+        id="giftSlipImage"
+        alt="Selected transfer slip"
+      >
+
+      <button
+        type="button"
+        id="giftRemoveSlip"
+        class="button button-outline"
+        data-gift-text="remove"
+      >
+        Remove image
+      </button>
+
+    </div>
+
+    <!-- ป้องกัน Bot เบื้องต้น -->
+    <div class="gift-honeypot" aria-hidden="true">
+      <label>
+        Website
+        <input
+          name="website"
+          type="text"
+          tabindex="-1"
+          autocomplete="off"
+        >
+      </label>
+    </div>
+
+    <!-- ข้อความเกี่ยวกับข้อมูลส่วนบุคคล -->
+    <p class="gift-privacy" data-gift-text="privacy">
+      Your details and slip will be used by the wedding organizers
+      for manual payment review.
     </p>
-    
+
+    <!-- ปุ่มส่งสลิป -->
     <button
-      class="copy-button"
-      id="copyAccount"
-      type="button"
-      data-i18n="copyAccount"
+      class="button button-primary gift-submit"
+      type="submit"
     >
-      Copy account number
+      <span data-gift-text="submit">Send transfer slip</span>
+      <span aria-hidden="true">♡</span>
     </button>
-    <div class="slip-preview">
-          <div><span class="slip-icon">↥</span><div><strong data-i18n="slipTitle">Share your transfer slip</strong><p data-i18n="slipDesc">Slip upload will be available in the next development phase.</p></div></div>
-          <button class="button button-outline" type="button" disabled data-i18n="uploadSlip">Upload slip · Coming soon</button>
-        </div>
-  </div>
+
+    <!-- แสดงสถานะการบันทึก -->
+    <p
+      id="giftStatus"
+      class="gift-status"
+      role="status"
+      aria-live="polite"
+    ></p>
+
+  </form>
+
+</div>
 
 </div>
         
@@ -324,6 +499,7 @@
   
   <script src="assets/js/api.js"></script>
   <script src="assets/js/rsvp.js"></script>
+  <script src="assets/js/gift.js"></script>
   <script src="assets/js/gift-toggle.js"></script>
 </body>
 </html>
