@@ -213,3 +213,6 @@ button { cursor: pointer; }
     transform: translateY(0);
   }
 }
+#guestCountField[hidden] {
+  display: none !important;
+}
