@@ -183,31 +183,31 @@
     toastTimer = setTimeout(() => toast.classList.remove("show"), 2800);
   }
 
-  const giftRevealButton = document.getElementById('giftRevealButton');
-const giftDetails = document.getElementById('giftDetails');
+// const giftRevealButton = document.getElementById('giftRevealButton');
+// const giftDetails = document.getElementById('giftDetails');
 
-if (giftRevealButton && giftDetails) {
-  giftRevealButton.addEventListener('click', () => {
-    const isHidden = giftDetails.hidden;
+// if (giftRevealButton && giftDetails) {
+//   giftRevealButton.addEventListener('click', () => {
+//     const isHidden = giftDetails.hidden;
 
-    giftDetails.hidden = !isHidden;
+//     giftDetails.hidden = !isHidden;
 
-    giftRevealButton.setAttribute('aria-expanded', String(isHidden));
+//     giftRevealButton.setAttribute('aria-expanded', String(isHidden));
 
-    giftRevealButton.innerHTML = isHidden
-      ? '💝 ซ่อนรายละเอียดของขวัญ'
-      : '🎁 ให้ของขวัญ (Send a Gift)';
+//     giftRevealButton.innerHTML = isHidden
+//       ? '💝 ซ่อนรายละเอียดของขวัญ'
+//       : '🎁 ให้ของขวัญ (Send a Gift)';
 
-    if (isHidden) {
-      setTimeout(() => {
-        giftDetails.scrollIntoView({
-          behavior: 'smooth',
-          block: 'center'
-        });
-      }, 100);
-    }
-  });
-}
+//     if (isHidden) {
+//       setTimeout(() => {
+//         giftDetails.scrollIntoView({
+//           behavior: 'smooth',
+//           block: 'center'
+//         });
+//       }, 100);
+//     }
+//   });
+// }
 
 
   // Start in English; visitors can switch to Thai.
