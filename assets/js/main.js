@@ -137,28 +137,26 @@
     revealElements.forEach(element => element.classList.add("is-visible"));
   }
 
-  // RSVP visual-only preview; backend connection is intentionally not active in Phase 1.
-  const rsvpForm = $("#rsvpForm");
+//   // RSVP visual-only preview; backend connection is intentionally not active in Phase 1.
+//   const rsvpForm = $("#rsvpForm");
+//   const attendanceInputs = $$("input[name='attendance']");
+//   const guestCountField = $("#guestCountField");
+//   attendanceInputs.forEach(input => input.addEventListener("change", () => {
+//     guestCountField.hidden = $('input[name="attendance"]:checked').value === "NO";
+//   }));
+//   rsvpForm?.addEventListener("submit", event => {
+//     event.preventDefault();
+//     if (!rsvpForm.reportValidity()) return;
+//     const status = $("#rsvpStatus");
+//     status.textContent = currentLanguage === "th"
+//       ? "ขอบคุณสำหรับการตอบรับ! ระบบบันทึกข้อมูลจะเปิดใช้งานใน Phase ถัดไป"
+//       : "Thank you! RSVP submission will be connected in the next phase.";
+//     showToast(currentLanguage === "th" ? "ตัวอย่างแบบฟอร์ม — ยังไม่ได้บันทึกข้อมูล" : "Preview only — your response was not saved.");
+//   });
 
-
-  const attendanceInputs = $$("input[name='attendance']");
-  const guestCountField = $("#guestCountField");
-  attendanceInputs.forEach(input => input.addEventListener("change", () => {
-    guestCountField.hidden = $('input[name="attendance"]:checked').value === "NO";
-  }));
-  rsvpForm?.addEventListener("submit", event => {
-    event.preventDefault();
-    if (!rsvpForm.reportValidity()) return;
-    const status = $("#rsvpStatus");
-    status.textContent = currentLanguage === "th"
-      ? "ขอบคุณสำหรับการตอบรับ! ระบบบันทึกข้อมูลจะเปิดใช้งานใน Phase ถัดไป"
-      : "Thank you! RSVP submission will be connected in the next phase.";
-    showToast(currentLanguage === "th" ? "ตัวอย่างแบบฟอร์ม — ยังไม่ได้บันทึกข้อมูล" : "Preview only — your response was not saved.");
-  });
-
-  const attendanceRadios = document.querySelectorAll(
-  'input[name="attendance"]'
-);
+//   const attendanceRadios = document.querySelectorAll(
+//   'input[name="attendance"]'
+// );
 
 
   // Copy bank account number
