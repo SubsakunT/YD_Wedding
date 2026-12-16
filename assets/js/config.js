@@ -17,5 +17,5 @@ window.WEDDING_CONFIG = {
   rsvpDeadline: " ",
   bankName: "ธนาคารกสิกรไทย",
   accountName: "น.ส. จิราพัชร ศิริผลหลาย",
-  accountNumber: "9999999999"
+  accountNumber: "152-1-63799-0"
 };
