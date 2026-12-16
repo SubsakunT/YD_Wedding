@@ -1,7 +1,7 @@
 // Method 2: server-only constants. Never copy these into browser JavaScript.
 // Use a private repository, and rotate the secret if it is ever exposed.
 const GAS_WEB_APP_URL = "https://script.google.com/macros/s/AKfycbwiCVkfzqQ7lhDi5vCH1wr5KltvV77fFAIXPZ6ki5id8una0QFjKP1uo3ITFIsSHmlP/exec";
-const WEDDING_API_SECRET = "7b747bbe-d069-4140-9b83-5e9230a119df0c317014-84da-41d7-a0d3-760f32fa7f0f";
+const WEDDING_API_SECRET = "bfa329aa-35c2-4cd2-b330-d62bc190af357216eded-3732-4a1f-a30a-1e51d2c0a8e8";
 
 const response = (body, status = 200, extra = {}) => Response.json(body, {
   status,
