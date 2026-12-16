@@ -55,7 +55,9 @@
     statusKey=""; receipt=""; status.textContent=""; delete status.dataset.state;
   });
   remove.addEventListener("click", () => { if (!busy) { slip.value=""; slip.setCustomValidity(""); clearPreview(); } });
-  [name, phone].forEach(input => input.addEventListener("input",()=>input.setCustomValidity("")));
+ name.addEventListener("input", () => {
+  name.setCustomValidity("");
+});
   function toBase64(file) {
     return new Promise((resolve,reject)=>{
       const reader=new FileReader();
@@ -69,9 +71,9 @@
     event.preventDefault();
     if (busy) return;
     name.value=name.value.trim().replace(/\s+/g," ");
-    const normalizedPhone=phone.value.trim().replace(/[\s()-]/g,"");
+    const normalizedPhone = phone;
     name.setCustomValidity(/^\S+\s+\S/.test(name.value) && name.value.length>=3 ? "" : tr("invalidName"));
-    phone.setCustomValidity(/^\+?\d{7,15}$/.test(normalizedPhone) ? "" : tr("invalidPhone"));
+    // phone.setCustomValidity(/^\+?\d{7,15}$/.test(normalizedPhone) ? "" : tr("invalidPhone"));
     date.max=todayTH();
     const file=slip.files[0];
     const fileError=checkFile(file);
