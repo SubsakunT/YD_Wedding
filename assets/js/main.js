@@ -139,6 +139,8 @@
 
   // RSVP visual-only preview; backend connection is intentionally not active in Phase 1.
   const rsvpForm = $("#rsvpForm");
+
+
   const attendanceInputs = $$("input[name='attendance']");
   const guestCountField = $("#guestCountField");
   attendanceInputs.forEach(input => input.addEventListener("change", () => {
@@ -153,6 +155,11 @@
       : "Thank you! RSVP submission will be connected in the next phase.";
     showToast(currentLanguage === "th" ? "ตัวอย่างแบบฟอร์ม — ยังไม่ได้บันทึกข้อมูล" : "Preview only — your response was not saved.");
   });
+
+  const attendanceRadios = document.querySelectorAll(
+  'input[name="attendance"]'
+);
+
 
   // Copy bank account number
   $("#copyAccount")?.addEventListener("click", async () => {
@@ -203,6 +210,8 @@ if (giftRevealButton && giftDetails) {
     }
   });
 }
+
+
   // Start in English; visitors can switch to Thai.
   setLanguage("th");
 })();
